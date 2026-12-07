@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="burger">
+
+        <!-- TOP BUN -->
+        <div class = "top-bun">
+
+          <img class="bun-img" src="https://i.pinimg.com/736x/f8/b3/14/f8b314933cfe678f466c3f0a1718b37a.jpg" alt="Top of burger bun"> 
+            <h1>TODO List</h1>
+            <h2>Keep organized!!</h2>
+        </div>
+
+        <!-- INPUT AREA -->
+        <div class="input-area">
+            <h2>Add a New Assignment</h2>
+            <div class="input-row">
+                  <div class="input-fields">
+                      <input type="text" id="taskName" placeholder="Enter task name...">
+                      <input type="text" id="taskClass" placeholder="Enter class...">
+                      <input type="date" id="dueDate">
+                  </div>
+                  <button onclick="addTask()"> + Add Assignment</button>
+            </div>
+        </div>
+
+
+        <!-- BURGER PATTY -->
+        <div class="patty">
+            <div class="task-section">
+                <h2> My Assignments</h2>
+                <div id="taskList">
+                    <p>No assignments</p>
+                </div>
+            </div>
+            <!-- BUTTONS -->
+            <div class="controls">
+                <h3>Task Controls</h3>
+                <button onclick="sortAlphabetically()"> Sort A-Z / Class</button>
+                <button onclick="sortByDate()"> Sort by Due Date</button>
+                <button class="clear-button" onclick="clearTasks()"> Clear All Tasks</button>
+            </div>
+        </div>
+
+        <!-- BOTTOM BUN -->
+        <div class="bottom-bun">
+            <img class ="bottom-bun-img" src="https://i.pinimg.com/736x/1a/7d/ad/1a7dad3d839b4c6f30952328dc96cbe7.jpg" alt="Bottom of a burger bun">
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>:3</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
